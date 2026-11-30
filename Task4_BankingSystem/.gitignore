@@ -1,0 +1,6 @@
+test_runner
+bank
+*.exe
+*.o
+*.db
+*.tmp

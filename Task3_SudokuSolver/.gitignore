@@ -1,0 +1,6 @@
+test_runner
+sudoku
+*.exe
+*.o
+*.db
+*.tmp

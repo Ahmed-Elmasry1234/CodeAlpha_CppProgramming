@@ -1,0 +1,6 @@
+test_runner
+cgpa
+*.exe
+*.o
+*.db
+*.tmp
